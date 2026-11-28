@@ -1,0 +1,26 @@
+
+# Eclipse / Spring Tools
+.metadata/
+**/.project
+**/.classpath
+**/.settings/
+
+# Maven generated files
+**/target/
+
+# Local configuration - contains passwords and secrets
+**/src/main/resources/application.properties
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

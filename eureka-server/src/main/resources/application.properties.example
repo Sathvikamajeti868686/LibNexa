@@ -1,0 +1,12 @@
+spring.application.name=eureka-server
+
+# Port number
+server.port=9000
+
+# Eureka Server URL
+eureka.client.service-url.defaultZone=http://localhost:9000/eureka/
+eureka.client.register-with-eureka=false
+eureka.client.fetch-registry=false
+
+# Eureka hostname
+eureka.instance.hostname=localhost
